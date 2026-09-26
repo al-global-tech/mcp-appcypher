@@ -485,6 +485,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
+- <img src="https://raw.githubusercontent.com/PSA-Team-source/AdLibrarySpy/main/extension/icons/icon-32.png" height="14" alt="AdLibrarySpy Logo" /> **[AdLibrarySpy](https://github.com/PSA-Team-source/AdLibrarySpy)** - Shopify store and Meta ads intelligence for AI assistants. Search 3.9M+ Shopify stores by measured traffic, growth, niche, tech and live Meta ads, browse ad creatives with AI hook/angle/offer labels, and read any store's live storefront (theme, best sellers, apps, pixels). Free and open source (MIT); remote server at `https://adlibraryspy.com/api/mcp`.
 
 <br />
 
